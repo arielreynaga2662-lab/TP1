@@ -1,0 +1,73 @@
+*{ box-sizing: border-box; 
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+header {
+    background-color: #5f0b0b;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+h2 {
+    color: #000000;
+    margin: 20px 0;
+    text-align: center;
+}
+.redes-sociales {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.redes-sociales a {
+    display: inline-block;
+    margin: 0 15px;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    color: white;
+    background-color: #5f0b0b;
+}
+.redes-sociales a[href*="facebook"]:hover {
+    box-shadow: 0 4px 15px rgb(22, 94, 248);
+    transform: translateY(-3px);
+}
+.redes-sociales a[href*="instagram"]:hover {
+    box-shadow: 0 4px 15px rgb(185, 8, 255);
+    transform: translateY(-3px);
+}
+.redes-sociales a[href*="tiktok"]:hover {
+    box-shadow: 0 4px 15px rgb(8, 255, 185);
+    transform: translateY(-3px);
+}
+ul {
+    text-align: center;
+    margin: 10px 0;
+    font-size: 18px;
+    color: #333;
+}
+li {
+    text-decoration: underline;
+    margin: 10px 0;
+}
+img {
+    text-align: center;
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+footer {
+    background-color: #5f0b0b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}   
+    
